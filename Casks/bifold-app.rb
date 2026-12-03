@@ -1,6 +1,6 @@
 cask "bifold-app" do
-  version "0.1.8"
-  sha256 "5d78f1c0d34d518d91639a2f079f6294ee6d068c196659eff76899808ad5cc4d"
+  version "0.2.0"
+  sha256 "6c4bf6d7983c518e95a2926694142722668add9cd2fd0506a0f590a81f957a8d"
 
   url "https://github.com/lab18net/bifold/releases/download/v#{version}/Bifold-#{version}-aarch64.app.zip"
   name "Bifold"

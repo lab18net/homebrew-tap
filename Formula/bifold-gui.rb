@@ -1,8 +1,8 @@
 class BifoldGui < Formula
   desc "Two-pane file manager, desktop window"
   homepage "https://lab18net.github.io/bifold/"
-  url "https://github.com/lab18net/bifold/archive/refs/tags/v0.1.8.tar.gz"
-  sha256 "63ee51a5c40cf4a91051c83e9288877cc537025e921d2f9c3531b86165132814"
+  url "https://github.com/lab18net/bifold/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "04458cb948cea07bac4a58e1166370d78a2d6f34eeddc81c89a712d869bd354c"
   license "MIT"
   head "https://github.com/lab18net/bifold.git", branch: "main"
 
